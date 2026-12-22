@@ -1,228 +1,27 @@
 <!doctype html>
-<html lang="uk">
+<html lang="uk" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ligatura417 — освітній простір Клітинського</title>
+<title>Прототип Ligatura417 — усі сторінки</title>
 <link rel="icon" href="assets/logo-black.svg">
-<style>
-@font-face{font-family:Unbounded;font-weight:300;font-display:swap;src:url('fonts/unbounded-cyrillic-300-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Unbounded;font-weight:300;font-display:swap;src:url('fonts/unbounded-latin-300-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Unbounded;font-weight:400;font-display:swap;src:url('fonts/unbounded-cyrillic-400-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Unbounded;font-weight:400;font-display:swap;src:url('fonts/unbounded-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url('fonts/manrope-cyrillic-400-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url('fonts/manrope-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url('fonts/manrope-cyrillic-600-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url('fonts/manrope-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url('fonts/manrope-cyrillic-700-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url('fonts/manrope-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-
-body{margin:0;background:#fff;color:#000;font-family:Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}a:hover{color:#555}
-.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9999px;border:3px solid #000;background:#000;color:#fff;font-weight:700;letter-spacing:-.03em;text-decoration:none;transition:background .15s cubic-bezier(.4,0,.2,1),color .15s cubic-bezier(.4,0,.2,1)}
-.btn:hover{background:#fff;color:#000}.btn:active{background:#888484;border-color:#888484;color:#fff}
-.btn-w{background:#fff;border-color:#fff;color:#000}.btn-w:hover{background:#000;color:#fff}
-.btn:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.mod{text-decoration:none;color:#000;transition:opacity .15s}.mod:hover{opacity:.55;color:#000}
-@media (max-width:768px){.hide-m{display:none !important}.stack-m{flex-direction:column !important}}
-@media (prefers-reduced-motion:reduce){.btn,.mod{transition:none}}
-
-</style>
+<link rel="stylesheet" href="assets/wireframe.css">
 </head>
 <body>
-<div style="width: 100%; overflow: hidden; background: #fff">
-
-<header style="position: relative; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px">
-  <a href="index.html" aria-label="Ligatura417 — на головну" style="display: block; line-height: 0"><img src="assets/logo-black.svg" alt="Ligatura417 — освітній простір Клітинського" style="width: clamp(170px, 18vw, 260px); height: auto"></a>
-  <nav class="hide-m" aria-label="Головне меню" style="display: flex; gap: 32px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em">
-    <a href="#modules" style="text-decoration: none">модулі</a>
-    <a href="#base" style="text-decoration: none">клінічна база</a>
-    <a href="#speaker" style="text-decoration: none">викладачі</a>
-    <a href="#contacts" style="text-decoration: none">контакти</a>
-  </nav>
-  <a class="btn" href="apply.html" style="height: 48px; padding: 0 22px; font-size: 18px">зголоситися</a>
-</header>
-
-<section aria-labelledby="hero-t" style="position: relative; padding: clamp(40px, 6vw, 96px) 20px clamp(48px, 7vw, 110px)">
-  <img class="hide-m" src="assets/arch.svg" alt="" aria-hidden="true" style="position: absolute; right: -4vw; top: clamp(40px, 6vw, 90px); width: clamp(260px, 38vw, 600px); height: auto; pointer-events: none">
-  <div class="stack-m" style="position: relative; display: flex; align-items: flex-end; gap: clamp(16px, 2.5vw, 40px); flex-wrap: wrap">
-    <p aria-hidden="true" style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(150px, 21vw, 320px); line-height: 0.74; letter-spacing: -0.07em">12</p>
-    <h1 id="hero-t" style="margin: 0; max-width: 640px; font-size: clamp(26px, 2.85vw, 46px); line-height: 0.95; letter-spacing: -0.03em; font-weight: 400"><strong>модулів тематичного вдосконалення</strong> стоматології, неврології, менеджменту діагностики та лікування скроневонижньощелепних розладів</h1>
-  </div>
-  <div style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 48px; margin-top: clamp(40px, 5vw, 72px)">
-    <a class="btn" href="apply.html" style="height: clamp(56px, 4.58vw, 72px); padding: 0 clamp(26px, 2.22vw, 36px); font-size: clamp(24px, 2.85vw, 44px)">зголоситися</a>
-    <div style="display: flex; align-items: flex-end; gap: 12px">
-      <span style="font-size: clamp(16px, 1.39vw, 21px); line-height: 1.1; letter-spacing: -0.02em">до</span>
-      <span style="font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(48px, 4.17vw, 68px); line-height: 0.8; letter-spacing: -0.06em">25</span>
-      <span style="font-size: clamp(16px, 1.39vw, 21px); line-height: 1.1; letter-spacing: -0.02em">балів БПР<br>за курс</span>
-    </div>
-    <div style="display: flex; align-items: flex-end; gap: 12px">
-      <span style="font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(48px, 4.17vw, 68px); line-height: 0.8; letter-spacing: -0.06em">01.09</span>
-      <span style="font-size: clamp(16px, 1.39vw, 21px); line-height: 1.1; letter-spacing: -0.02em">старт оновленого<br>простору, 2026</span>
-    </div>
-  </div>
+<header><div class="wrap"><a class="logo" href="home.html"><img src="assets/logo-black.svg" alt="Ligatura417 — освітній простір Клітинського"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">меню</button><nav id="menu" aria-label="Головне меню"><a href="modules.html">модулі</a><a href="test.html">тест на рівень</a><a href="home.html#base">клінічна база</a><a href="teachers.html">викладачі</a><a href="#contacts">контакти</a></nav><a class="btn" href="apply.html">зголоситися</a></div></header>
+<main>
+<section id="pages" class="wrap pad">
+<h1 class="title">прототип ligatura417</h1><ol class="list"><li><span class="num">01</span><div><a class="mod" href="home.html">Головна</a><div class="muted">/</div></div></li><li><span class="num">02</span><div><a class="mod" href="modules.html">Модулі</a><div class="muted">/moduli/</div></div></li><li><span class="num">03</span><div><a class="mod" href="module.html">Сторінка модуля (приклад 08)</a><div class="muted">/moduli/menedzhment-snshchr/</div></div></li><li><span class="num">04</span><div><a class="mod" href="test.html">Тест на рівень</a><div class="muted">/test/</div></div></li><li><span class="num">05</span><div><a class="mod" href="teachers.html">Викладачі</a><div class="muted">/vykladachi/</div></div></li><li><span class="num">06</span><div><a class="mod" href="teacher-klitynskyi.html">CV: Юрій Клітинський</a><div class="muted">/vykladachi/yurii-klitynskyi/</div></div></li><li><span class="num">07</span><div><a class="mod" href="apply.html">Заявка</a><div class="muted">/zaiavka/</div></div></li><li><span class="num">08</span><div><a class="mod" href="privacy.html">Політика конфіденційності</a><div class="muted">/polityka-konfidentsiinosti/</div></div></li></ol>
 </section>
-
-<section aria-label="Навчання" style="position: relative; height: clamp(560px, 57vw, 880px); background: #000; color: #fff">
-  <div data-picture-slot style="position: absolute; inset: 0 0 25% 0; background: #d9dcdf; color: #555; display: flex; align-items: center; justify-content: center; font-size: 16px">Фото: практичне заняття в малій групі</div>
-  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 70%; background: linear-gradient(rgba(102,102,102,0) 0.07%, #000 45%); pointer-events: none"></div>
-  <div style="position: absolute; left: 20px; right: 20px; bottom: clamp(28px, 4vw, 60px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
-    <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 11.5vw, 180px); line-height: 0.82; letter-spacing: -0.07em">практика</p>
-    <p style="margin: 0; max-width: 420px; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Лекції та практичну частину викладатимуть найдосвідченіші викладачі вищих медичних закладів України</p>
-  </div>
-</section>
-
-<section id="modules" aria-labelledby="mod-t" style="display: flex; flex-wrap: wrap; gap: 40px 20px; padding: clamp(60px, 7vw, 110px) 20px">
-  <div style="flex: 1 1 300px">
-    <h2 id="mod-t" style="position: sticky; top: 20px; margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(40px, 4.51vw, 72px); line-height: 0.82; letter-spacing: -0.05em">модулі тематичного вдосконалення</h2>
-  </div>
-  <ol style="flex: 2 1 640px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 36px 20px">
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">01</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Ортопедична стоматологія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">02</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Хірургічна стоматологія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">03</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Ортодонтія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">04</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Пародонтологія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">05</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Гнатологія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">06</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Неврологія для стоматологів</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">07</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Функціональна стоматологія</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">08</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Мультидисциплінарний менеджмент діагностики та лікування скроневонижньощелепних розладів</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">09</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Невідкладні стани</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">10</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Анестезіологічний супровід при стоматологічних втручаннях</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">11</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Медсестринська справа та підготовка асистентів стоматолога</a>
-      </li>
-    
-      <li style="display: flex; gap: 16px; min-width: 0; border-top: 1px solid #000; padding-top: 14px">
-        <span style="flex: 0 0 auto; min-width: 1.7em; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(36px, 3.5vw, 56px); line-height: 0.85; letter-spacing: -0.06em">12</span>
-        <a class="mod" href="module.html" style="display: block; min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(19px, 1.8vw, 28px); line-height: 1.1; letter-spacing: -0.02em">Модулі для зубних техніків</a>
-      </li>
-    
-  </ol>
-</section>
-
-<section id="base" aria-labelledby="base-t" style="background: #000; color: #fff">
-  <div style="position: relative; height: clamp(480px, 50vw, 760px)">
-    <div data-picture-slot style="position: absolute; inset: 0 0 20% 0; background: #c9cfd3; color: #444; display: flex; align-items: center; justify-content: center; font-size: 16px">Фото: кабінет клінічної бази</div>
-    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 60%; background: linear-gradient(rgba(102,102,102,0) 0.07%, #000 55%); pointer-events: none"></div>
-    <h2 id="base-t" style="position: absolute; left: 20px; bottom: 24px; margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 11.5vw, 180px); line-height: 0.82; letter-spacing: -0.07em">база</h2>
-  </div>
-  <div style="display: flex; flex-wrap: wrap; gap: 32px 20px; padding: 32px 20px clamp(60px, 7vw, 110px)">
-    <p style="flex: 1 1 420px; margin: 0; font-size: clamp(24px, 2.85vw, 44px); line-height: 0.98; font-weight: 700; letter-spacing: -0.03em">клінічна база — стоматологічний медичний центр Ligatura417</p>
-    <div style="flex: 1 1 420px">
-      <p style="margin: 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.2; letter-spacing: -0.02em">В клініці реалізований повний цифровий протокол діагностики та реабілітації пацієнтів, в тому числі з функціональними розладами зубощелепно-лицевої ділянки.</p>
-      <ul style="margin: 24px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.2">
-        <li style="display: flex; gap: 14px"><span aria-hidden="true" style="flex: 0 0 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: #fff"></span>Повний цифровий протокол діагностики</li>
-        <li style="display: flex; gap: 14px"><span aria-hidden="true" style="flex: 0 0 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: #fff"></span>Реабілітація пацієнтів з функціональними розладами</li>
-        <li style="display: flex; gap: 14px"><span aria-hidden="true" style="flex: 0 0 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: #fff"></span>Практична частина модулів — на базі клініки</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="speaker" aria-labelledby="sp-t" style="padding: clamp(60px, 7vw, 110px) 20px">
-  <div class="stack-m" style="display: flex; gap: clamp(32px, 4vw, 64px); align-items: center">
-    <div data-picture-slot style="flex: 0 0 auto; width: clamp(240px, 28vw, 412px); aspect-ratio: 1; border-radius: 50%; background: #c4c4c4; color: #333; display: flex; align-items: center; justify-content: center; font-size: 16px">Портрет спікера</div>
-    <div style="flex: 1 1 auto; min-width: 0">
-      <h2 id="sp-t" style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 7vw, 112px); line-height: 0.82; letter-spacing: -0.07em">юрій клітинський</h2>
-      <p style="margin: 20px 0 0; max-width: 620px; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.2; letter-spacing: -0.02em"><strong>Засновник освітнього простору Ligatura417.</strong> Доцент кафедри ортопедичної стоматології НМУ ім. О.О. Богомольця та кафедри щелепно-лицевої хірургії ІПО НМУ. Науковий редактор перекладних видань Марії Кляйнрок і Джеффрі Окесона.</p>
-    </div>
-  </div>
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 40px 20px; margin-top: clamp(48px, 6vw, 90px)">
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">33</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">роки клінічної практики</p>
-      </div>
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">30</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">років викладацької діяльності</p>
-      </div>
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">&gt;1500</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">реабілітованих пацієнтів з функціональними розладами</p>
-      </div>
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">&gt;100</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">доповідей на конгресах і конференціях</p>
-      </div>
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">&gt;100</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">друкованих робіт у профільних виданнях</p>
-      </div>
-    
-      <div style="border-top: 1px solid #000; padding-top: 14px">
-        <p style="margin: 0; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(56px, 6.67vw, 100px); line-height: 0.8; letter-spacing: -0.07em">30</p>
-        <p style="margin: 14px 0 0; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.15; letter-spacing: -0.02em">авторських майстер-класів і курсів</p>
-      </div>
-    
-  </div>
-</section>
-
-<section aria-labelledby="cta-t" style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(64px, 7.3vw, 112px) 20px clamp(72px, 8vw, 118px); background: linear-gradient(0deg, #bcb7b7, #f6f4f4)">
-  <h2 id="cta-t" style="margin: 0; max-width: 900px; font-size: clamp(28px, 2.85vw, 46px); line-height: 0.95; letter-spacing: -0.03em">Освітній простір відкриває новий етап 1 вересня 2026 року</h2>
-  <p style="margin: 20px 0 0; max-width: 680px; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.2; letter-spacing: -0.02em">Залиште заявку зараз — отримаєте пріоритетне запрошення на стартові модулі. Розклад, теми та деталі участі будуть доступні після офіційного запуску.</p>
-  <a class="btn" href="apply.html" style="margin-top: 28px; height: clamp(56px, 4.58vw, 72px); padding: 0 clamp(26px, 2.22vw, 36px); font-size: clamp(24px, 2.85vw, 44px)">зголоситися</a>
-</section>
-
-<footer id="contacts" style="background: #000; color: #fff; padding: 60px 20px">
-  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
-    <img src="assets/logo-white.svg" alt="Ligatura417 — освітній простір Клітинського" style="width: clamp(240px, 34vw, 497px); height: auto; align-self: flex-start">
-    <div style="flex: 0 1 520px; display: flex; flex-direction: column; gap: 22px; font-size: clamp(16px, 1.39vw, 21px); line-height: 1.2">
-      <a href="tel:+380970777725" style="color: #fff; text-decoration: none; font-family: Unbounded, Arial, sans-serif; font-weight: 300; font-size: clamp(26px, 2.6vw, 40px); letter-spacing: -0.05em">+380 97 077 77 25</a>
-      <p style="margin: 0">Пишіть у Viber, Telegram або WhatsApp: ваше ПІП, питання та побажання. Ми звʼяжемося з вами серед перших після відкриття набору.</p>
-      <a class="btn btn-w" href="apply.html" style="align-self: flex-start; height: 56px; padding: 0 28px; font-size: 24px">зголоситися</a>
-    </div>
-  </div>
-  <p style="margin: 48px 0 0; font-size: 14px; color: #bcb7b7">© 2026 Ligatura417. Освітній простір Клітинського</p>
+</main>
+<footer id="contacts">
+  <div class="foot"><img src="assets/logo-white.svg" alt="Ligatura417 — освітній простір Клітинського">
+    <div><a class="phone" href="tel:+380970777725">+380 97 077 77 25</a>
+      <p>Пишіть у Viber, Telegram або WhatsApp: ваше ПІП, питання та побажання. Ми зв’яжемося з вами серед перших після відкриття набору.</p>
+      <a class="btn btn-w btn-lg" href="apply.html">зголоситися</a></div></div>
+  <p class="copy"><span>© 2026 Ligatura417. Освітній простір Клітинського</span><a href="privacy.html">Політика конфіденційності</a><a href="index.html">усі сторінки прототипу</a></p>
 </footer>
-
-</div>
-
+<script src="assets/wireframe.js"></script>
 </body>
 </html>
